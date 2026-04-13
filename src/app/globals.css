@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+:root {
+  --color-primary-p01: #2261c2;
+  --color-primary-p02: #d42686;
+  --gray-scale-01: #141b2a;
+  --gray-scale-02: #30394b;
+  --gray-scale-03: #4d576a;
+  --gray-scale-04: #6c7689;
+  --gray-scale-05: #969fb0;
+  --gray-scale-06: #e3e7ed;
+  --gray-scale-07: #ffffff;
+  --surface-01: #f8f8f9;
+  --gray-divider-01: #e3e7ed;
+}
